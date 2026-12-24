@@ -19,8 +19,21 @@ Public CNNs already score high, so the edge comes from rigorous evaluation (macr
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50.a1_in1k | auc=0.9991, accuracy=0.9843, macro_f1=0.9843, balanced_accuracy=0.9843 |
+| **ours** | convnext_small.fb_in22k_ft_in1k | auc=0.9989, accuracy=0.9861, macro_f1=0.9861, balanced_accuracy=0.9861 |
+
+![confusion.png](results/03_brain_tumor_mri/confusion.png)
+![roc.png](results/03_brain_tumor_mri/roc.png)
+![curves.png](results/03_brain_tumor_mri/curves.png)
+![gradcam.png](results/03_brain_tumor_mri/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: 1,080 images, single run. 98.61% vs 98.43% accuracy is a difference of about 2 images; AUC is slightly lower than the baseline (0.9989 vs 0.9991). Treat the two models as equivalent.
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).
