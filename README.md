@@ -1,6 +1,6 @@
 # Brain Tumour MRI Classification (4 classes)
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-brain-tumor-mri/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/brain-tumor-mri/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** MRI
 **Dataset:** [masoudnickparvar/brain-tumor-mri-dataset](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset)
